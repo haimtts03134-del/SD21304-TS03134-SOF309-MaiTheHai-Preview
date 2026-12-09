@@ -21,3 +21,11 @@ tomcat.*/
 
 # OS
 .DS_Store
+
+# Internal memory & secrets/data
+.antigravity/
+.env
+.env.*
+*.bak
+*.sqlite
+*.db
